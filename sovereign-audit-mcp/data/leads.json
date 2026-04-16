@@ -1,0 +1,13 @@
+[
+  {
+    "id": "1776305592564",
+    "timestamp": "2026-04-16T02:13:12.564Z",
+    "status": "New",
+    "name": "John Doe",
+    "email": "john@bigbusiness.com.au",
+    "revenue": "$50k+",
+    "hoursWasted": "20+",
+    "manualTask": "Manually categorizing 500 leads every Monday.",
+    "priority": "High Priority"
+  }
+]
